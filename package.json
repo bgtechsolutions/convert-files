@@ -1,0 +1,22 @@
+{
+  "name": "docx-converter",
+  "version": "1.0.0",
+  "description": "Microserviço para converter campos [campo] para {{campo}} em arquivos DOCX",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "keywords": [
+    "docx",
+    "converter",
+    "cloudflare-workers",
+    "zapsign"
+  ],
+  "author": "BG Tech Solutions",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^4.65.0"
+  }
+}
